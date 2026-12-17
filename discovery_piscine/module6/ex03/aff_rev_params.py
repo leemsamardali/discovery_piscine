@@ -3,7 +3,8 @@
 import sys
 
 if len(sys.argv) > 2:
-    for i in range(len(sys.argv)-1,0,-1):
-        print(sys.argv[i])
+     print("none")
+   
 else:
-    print("none")
+     for i in range(len(sys.argv)-1,0,-1):
+            print(sys.argv[i])
